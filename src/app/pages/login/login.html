@@ -1,0 +1,28 @@
+<div class="container d-flex justify-content-center align-items-center vh-100">
+
+  <div class="card-custom col-md-4">
+
+    <h3 class="text-center mb-4">Cajero Automatico</h3>
+
+    <input class="form-control mb-2"
+    placeholder="Número de cuenta"
+    [(ngModel)]="numeroCuenta">
+
+    <input class="form-control mb-3"
+    type="password"
+    placeholder="PIN"
+    [(ngModel)]="pin">
+
+    <button class="btn btn-primary w-100 mb-2"
+    (click)="login()">
+      Ingresar
+    </button>
+
+    
+    <div class="text-center">
+      <a routerLink="/registro">Crear cuenta</a>
+    </div>
+
+  </div>
+
+</div>

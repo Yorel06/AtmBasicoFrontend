@@ -1,0 +1,20 @@
+<div class="container mt-5 col-4">
+
+    <h3>Depositar Dinero</h3>
+
+    <input class="form-control mb-3"
+    type="number"
+    placeholder="Monto"
+    [(ngModel)]="monto">
+
+    <button class="btn btn-success w-100"
+    (click)="depositar()">
+    Depositar
+    </button>
+
+    <button class="btn btn-secondary mt-3"
+    routerLink="/menu">
+    Volver al menú
+    </button>
+
+</div>
